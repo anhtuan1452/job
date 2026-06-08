@@ -1,0 +1,14 @@
+PyQt6>=6.7.1
+PyQt6-WebEngine>=6.7.0
+nuitka>=2.4.8
+opencv-python>=4.10.0
+numpy>=1.26.4
+paddleocr>=2.7.3
+paddlepaddle>=2.6.1
+rapidfuzz>=3.9.6
+requests>=2.32.3
+python-dotenv>=1.0.1
+PyYAML>=6.0.2
+cryptography>=42.0.0
+openai-whisper>=20231117
+torch>=2.3.1

@@ -1,0 +1,22 @@
+[
+  {
+    "key": "AISL1.eyJjdXN0b21lciI6IkJvYiIsImV4cGlyZXNfYXQiOiIyMDI2LTA2LTE3VDEyOjU1OjI1LjQzODE0NiswMDowMCIsImlzc3VlZF9hdCI6IjIwMjYtMDYtMDdUMTI6NTU6MjUuNDM4MTQ2KzAwOjAwIiwibm90ZXMiOiIiLCJwbGFuIjoicHJvIiwicHJvZHVjdCI6IkFJIFN1YnRpdGxlIFRyYW5zbGF0b3IiLCJzdGF0dXMiOiJhY3RpdmUifQ.8b714df56f0c",
+    "customer": "Bob",
+    "product": "AI Subtitle Translator",
+    "plan": "pro",
+    "issued_at": "2026-06-07T12:55:25.438146+00:00",
+    "expires_at": "2026-06-17T12:55:25.438146+00:00",
+    "status": "active",
+    "notes": ""
+  },
+  {
+    "key": "AISL1.eyJjdXN0b21lciI6IkFsaWNlIiwiZXhwaXJlc19hdCI6IjIwMjYtMDctMDdUMTI6NTQ6MzMuNzAyNzUzKzAwOjAwIiwiaXNzdWVkX2F0IjoiMjAyNi0wNi0wN1QxMjo1NDozMy43MDI3NTMrMDA6MDAiLCJub3RlcyI6IiIsInBsYW4iOiJzdGFuZGFyZCIsInByb2R1Y3QiOiJBSSBTdWJ0aXRsZSBUcmFuc2xhdG9yIiwic3RhdHVzIjoiYWN0aXZlIn0.7567fd38e710",
+    "customer": "Alice",
+    "product": "AI Subtitle Translator",
+    "plan": "standard",
+    "issued_at": "2026-06-07T12:54:33.702753+00:00",
+    "expires_at": "2026-07-07T12:54:33.702753+00:00",
+    "status": "active",
+    "notes": ""
+  }
+]

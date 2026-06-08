@@ -1,0 +1,22 @@
+[
+  {
+    "key": "AISL1.eyJjdXN0b21lciI6Ik9mZmxpbmUgUlNBIFVzZXIiLCJleHBpcmVzX2F0IjoiMjAyNi0wNy0wN1QxMzoxMDowNi44NzM0MjcrMDA6MDAiLCJpc3N1ZWRfYXQiOiIyMDI2LTA2LTA3VDEzOjEwOjA2Ljg3MzQyNyswMDowMCIsIm5vdGVzIjoiIiwicGxhbiI6InN0YW5kYXJkIiwicHJvZHVjdCI6IkFJIFN1YnRpdGxlIFRyYW5zbGF0b3IiLCJzdGF0dXMiOiJhY3RpdmUifQ.DwakMlqD_zesPUiNoFKfAfXAJq0fKv-mqFyb2e-hUTAhY07-BVwY50PxSLqqKeR_rT3rinDMYq14lcNrg989VRa11_tVy3tApdboTr3y8ZVTq4jN3jA5cfNR9A4DAxr17eMWtf8pjCpa-OJgXTni-vIByYVDsK3RDdeFE0YupEexNvoVG50PH7LdaDODnwzDL85GGtxhvT_8EXlZ-uf1psn1QQdD40HAAkyTMgqZ7ciaybXfDMDwkDOBqyovZfPmjtEk4XGr4rZUw0i45BAgj6i6b8X4965hLtnTVPpyAgbPGjMcQZBOgmPi-3AfRxv7TCqg1n7lRSL8L5rSZrI4pg",
+    "customer": "Offline RSA User",
+    "product": "AI Subtitle Translator",
+    "plan": "standard",
+    "issued_at": "2026-06-07T13:10:06.873427+00:00",
+    "expires_at": "2026-07-07T13:10:06.873427+00:00",
+    "status": "active",
+    "notes": ""
+  },
+  {
+    "key": "AISL1.eyJjdXN0b21lciI6IlYxIFRlc3QiLCJleHBpcmVzX2F0IjoiMjAyNi0wNy0wN1QxMzowOTowMS4yODU0ODMrMDA6MDAiLCJpc3N1ZWRfYXQiOiIyMDI2LTA2LTA3VDEzOjA5OjAxLjI4NTQ4MyswMDowMCIsIm5vdGVzIjoiIiwicGxhbiI6InN0YW5kYXJkIiwicHJvZHVjdCI6IkFJIFN1YnRpdGxlIFRyYW5zbGF0b3IiLCJzdGF0dXMiOiJhY3RpdmUifQ.o8Hm3dUMaGCc_60VPohrfgow2rNn5o0l3jX3R-2UbBklII4HSTUi5qJIzEuFu0-x8VpS5pyHYnu8bLW6v0ITcm0iXNrlMZi2Jgmxq2tJVWslRxKzAUWckze2RLd0os58llvYZdBOnAZgXT6LaFvxyMqdobebgBokWtgmkVK2FjC4L6JgsP0M3g2l3dawwNCW23NQfllBWGa2mETQe5Aa-2yxdyYVWqUUv7iMvm1CX1TbT9D34c2IQwxzBlE6QskHFt7qlDMWZh9ko7hnhCAnAXnULnaZMiVRQXm1mj3R7sUUsD_Qe7AabOjSFyAXaSyhMJHbmXWhqgGPNUHhAZ-8Xw",
+    "customer": "V1 Test",
+    "product": "AI Subtitle Translator",
+    "plan": "standard",
+    "issued_at": "2026-06-07T13:09:01.285483+00:00",
+    "expires_at": "2026-07-07T13:09:01.285483+00:00",
+    "status": "active",
+    "notes": ""
+  }
+]
